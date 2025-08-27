@@ -1,14 +1,14 @@
-def animales(input):
-    
+def animales(animal):
     '''
     Como hace el animalito?
     '''
-    
-    if input.lower() == 'gato':
+    animal = animal.strip().lower()   # normaliza entrada
+
+    if animal == 'gato':
         print('miau')
-    if input.lower() == 'perro':
+    elif animal == 'perro':           # cambiado de if a elif
         print('guau')
-    if input.lower() == 'fox':
+    elif animal == 'fox':             # cambiado de if a elif
         print('https://www.youtube.com/watch?v=jofNR_WkoCE')
     else:
         raise ValueError('animal no reconocido :(')
